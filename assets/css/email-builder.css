@@ -1,0 +1,358 @@
+/* ==========================================================================
+   Email Builder — Premium Light Theme Overrides (Canva/Mailchimp Style)
+   ========================================================================== */
+
+/* Main Container */
+#gjs {
+    height: 700px;
+    border: 1px solid #cbd5e1;
+    border-radius: 12px;
+    overflow: hidden;
+    background-color: #f1f5f9;
+    box-shadow: 0 4px 20px rgba(0, 0, 0, 0.03);
+}
+
+/* Background Color Overrides for Panels */
+.gjs-one-bg {
+    background-color: #ffffff !important;
+}
+
+.gjs-two-bg {
+    background-color: #f8fafc !important;
+    border-left: 1px solid #e2e8f0 !important;
+}
+
+.gjs-three-bg {
+    background-color: #f1f5f9 !important;
+    border-bottom: 1px solid #e2e8f0 !important;
+}
+
+/* Text Colors */
+.gjs-four-color, 
+.gjs-four-color-h:hover, 
+.gjs-four-bg {
+    color: #334155 !important;
+}
+
+/* Buttons in GrapesJS Panels */
+.gjs-pn-btn {
+    color: #64748b !important;
+    border-radius: 6px !important;
+    margin: 4px !important;
+    padding: 6px !important;
+    transition: all 0.2s ease !important;
+}
+
+.gjs-pn-btn.gjs-pn-active {
+    background-color: #e0e7ff !important;
+    color: #4f46e5 !important;
+    box-shadow: none !important;
+}
+
+.gjs-pn-btn:hover {
+    background-color: #f1f5f9 !important;
+    color: #1e293b !important;
+}
+
+/* Panels Layout */
+.gjs-pn-commands {
+    border-bottom: 1px solid #e2e8f0 !important;
+    box-shadow: none !important;
+}
+
+.gjs-pn-views {
+    border-bottom: 1px solid #e2e8f0 !important;
+}
+
+.gjs-pn-views-container {
+    background-color: #ffffff !important;
+    border-left: 1px solid #e2e8f0 !important;
+}
+
+/* Blocks Grid & Styling */
+.gjs-block-category .gjs-title {
+    background: #f8fafc !important;
+    border-bottom: 1px solid #f1f5f9 !important;
+    color: #475569 !important;
+    font-family: 'Inter', sans-serif !important;
+    font-size: 11px !important;
+    font-weight: 700 !important;
+    text-transform: uppercase !important;
+    letter-spacing: 0.07em !important;
+    padding: 14px 18px !important;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.gjs-block-category .gjs-blocks-c {
+    padding: 15px !important;
+    display: grid !important;
+    grid-template-columns: 1fr 1fr;
+    gap: 12px;
+    background: #ffffff !important;
+}
+
+.gjs-block {
+    width: 100% !important;
+    min-height: 85px !important;
+    display: flex !important;
+    flex-direction: column !important;
+    justify-content: center !important;
+    align-items: center !important;
+    background: #ffffff !important;
+    border-radius: 8px !important;
+    border: 1px solid #e2e8f0 !important;
+    transition: all 0.2s cubic-bezier(0.4, 0, 0.2, 1) !important;
+    box-shadow: 0 1px 3px rgba(0, 0, 0, 0.02) !important;
+    cursor: grab !important;
+    padding: 12px 8px !important;
+}
+
+.gjs-block:hover {
+    background: #4f46e5 !important;
+    border-color: #4f46e5 !important;
+    transform: translateY(-2px) !important;
+    box-shadow: 0 4px 12px rgba(79, 70, 229, 0.25) !important;
+}
+
+.gjs-block:active {
+    transform: translateY(-1px) !important;
+    cursor: grabbing !important;
+}
+
+.gjs-block-label {
+    margin-top: 8px !important;
+    font-size: 11px !important;
+    font-weight: 600 !important;
+    font-family: 'Inter', sans-serif !important;
+    color: #475569 !important;
+    text-align: center;
+}
+
+.gjs-block:hover .gjs-block-label {
+    color: #ffffff !important;
+}
+
+.gjs-block svg {
+    width: 24px !important;
+    height: 24px !important;
+    fill: #64748b !important;
+    transition: fill 0.2s ease !important;
+}
+
+.gjs-block:hover svg {
+    fill: #ffffff !important;
+}
+
+/* Style Manager & Traits Panel Inputs */
+.gjs-sm-sector-title {
+    background: #f8fafc !important;
+    border-bottom: 1px solid #e2e8f0 !important;
+    color: #334155 !important;
+    font-family: 'Inter', sans-serif !important;
+    font-size: 12px !important;
+    font-weight: 600 !important;
+    padding: 12px 16px !important;
+}
+
+.gjs-sm-properties {
+    background: #ffffff !important;
+    padding: 15px !important;
+}
+
+.gjs-sm-property {
+    margin-bottom: 12px !important;
+}
+
+.gjs-sm-label {
+    font-family: 'Inter', sans-serif !important;
+    font-size: 11px !important;
+    color: #64748b !important;
+    font-weight: 500 !important;
+    margin-bottom: 6px !important;
+}
+
+.gjs-sm-field input, 
+.gjs-sm-field select, 
+.gjs-sm-field textarea,
+.gjs-field select,
+.gjs-field input {
+    background-color: #ffffff !important;
+    border: 1px solid #cbd5e1 !important;
+    color: #1e293b !important;
+    border-radius: 6px !important;
+    padding: 8px 10px !important;
+    font-size: 12px !important;
+    font-family: 'Inter', sans-serif !important;
+}
+
+.gjs-sm-field input:focus, 
+.gjs-sm-field select:focus,
+.gjs-field input:focus {
+    border-color: #6366f1 !important;
+    box-shadow: 0 0 0 2px rgba(99, 102, 241, 0.15) !important;
+    outline: none !important;
+}
+
+/* Selected Component Canvas Highlight */
+.gjs-highlighter {
+    outline: 2px solid #4f46e5 !important;
+}
+
+.gjs-badge {
+    background-color: #4f46e5 !important;
+    font-family: 'Inter', sans-serif !important;
+    font-size: 10px !important;
+    font-weight: 600 !important;
+    border-radius: 4px !important;
+    padding: 3px 6px !important;
+}
+
+/* Contextual component toolbar (delete, move, etc.) */
+.gjs-toolbar {
+    background-color: #4f46e5 !important;
+    border-radius: 6px !important;
+    box-shadow: 0 10px 15px -3px rgba(0, 0, 0, 0.1) !important;
+}
+
+.gjs-toolbar-item {
+    color: #ffffff !important;
+    padding: 6px 8px !important;
+}
+
+.gjs-toolbar-item:hover {
+    background-color: rgba(255, 255, 255, 0.15) !important;
+}
+
+/* Rich Text Editor Toolbar (Floating when editing text) */
+.gjs-rte-toolbar {
+    background-color: #0f172a !important;
+    border-radius: 8px !important;
+    padding: 4px !important;
+    box-shadow: 0 10px 25px -5px rgba(0, 0, 0, 0.2) !important;
+    border: none !important;
+}
+
+.gjs-rte-action {
+    color: #cbd5e1 !important;
+    border-radius: 4px !important;
+    margin: 2px !important;
+}
+
+.gjs-rte-action:hover, 
+.gjs-rte-action.gjs-rte-active {
+    background-color: rgba(255, 255, 255, 0.15) !important;
+    color: #ffffff !important;
+}
+
+/* Custom Top Control Bar Layout (Standard HTML) */
+.builder-topbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background: #ffffff;
+    border: 1px solid #cbd5e1;
+    border-bottom: none;
+    border-radius: 12px 12px 0 0;
+    padding: 12px 24px;
+    box-sizing: border-box;
+}
+
+.builder-topbar-group {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+}
+
+.builder-btn {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 6px;
+    background: #ffffff;
+    border: 1px solid #cbd5e1;
+    color: #475569;
+    border-radius: 6px;
+    padding: 8px 14px;
+    font-size: 13px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: all 0.15s ease;
+    font-family: 'Inter', sans-serif;
+}
+
+.builder-btn:hover {
+    background: #f8fafc;
+    border-color: #94a3b8;
+    color: #0f172a;
+}
+
+.builder-btn:active {
+    transform: scale(0.97);
+}
+
+.builder-btn.btn-active {
+    background: #e0e7ff;
+    border-color: #6366f1;
+    color: #4f46e5;
+}
+
+/* Personalization Tags Dropdown */
+.builder-dropdown {
+    position: relative;
+    display: inline-block;
+}
+
+.builder-dropdown-content {
+    display: none;
+    position: absolute;
+    right: 0;
+    top: 100%;
+    margin-top: 6px;
+    background-color: #ffffff;
+    min-width: 180px;
+    box-shadow: 0 10px 15px -3px rgba(0, 0, 0, 0.1), 0 4px 6px -2px rgba(0, 0, 0, 0.05);
+    border: 1px solid #e2e8f0;
+    border-radius: 8px;
+    z-index: 10000;
+    overflow: hidden;
+}
+
+.builder-dropdown-content button {
+    display: block;
+    width: 100%;
+    padding: 10px 16px;
+    border: none;
+    background: none;
+    text-align: left;
+    font-size: 13px;
+    color: #334155;
+    cursor: pointer;
+    font-family: inherit;
+    transition: background 0.15s ease;
+}
+
+.builder-dropdown-content button:hover {
+    background-color: #f1f5f9;
+    color: #0f172a;
+}
+
+.builder-dropdown:hover .builder-dropdown-content {
+    display: block;
+}
+
+/* Canvas Document Scroller Customization */
+.gjs-cv-canvas {
+    width: 100% !important;
+    height: 100% !important;
+    top: 0 !important;
+}
+
+/* Style for Video Placeholder Component */
+.email-video-ph {
+    transition: opacity 0.2s ease;
+}
+.email-video-ph:hover {
+    opacity: 0.9;
+}

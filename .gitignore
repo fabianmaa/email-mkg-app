@@ -1,0 +1,8 @@
+.agents/
+.vscode/
+.idea/
+*.log
+vendor/
+node_modules/
+.DS_Store
+Thumbs.db

@@ -1,0 +1,33 @@
+# Email Marketing App - .htaccess
+# Optimized for Shared Hosting & LiteSpeed
+
+# 1. Disable Directory Listing
+Options -Indexes
+
+# 2. Set Default Entry Point
+DirectoryIndex index.php
+
+# 3. URL Rewriting
+<IfModule mod_rewrite.c>
+    RewriteEngine On
+    
+    # If the requested filename exists as a file or directory, serve it directly
+    RewriteCond %{REQUEST_FILENAME} !-f
+    RewriteCond %{REQUEST_FILENAME} !-d
+    
+    # Otherwise, send everything to index.php
+    RewriteRule ^(.*)$ index.php [L,QSA]
+</IfModule>
+
+# 4. Security: Protect sensitive directories
+<IfModule mod_authz_core.c>
+    <FilesMatch "^\.">
+        Require all denied
+    </FilesMatch>
+    <FilesMatch "\.(sql|log|json|md)$">
+        Require all denied
+    </FilesMatch>
+</IfModule>
+
+# Special case for public uploads if needed
+# (Permissions should be handled via PHP and folder permissions primarily)
